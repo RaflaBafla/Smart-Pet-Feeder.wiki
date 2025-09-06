@@ -1,5 +1,5 @@
 Welcome to the Smart-Pet-Feeder wiki!
-This is the complete documantion (step by step) for my final ECE project - The Smart Pet Feeder. Final code and project pictures are provided in the home page.
+This is the complete documantion (step by step) for my final ECE project - The Smart Pet Feeder. Final code and project pictures are provided in the home page (Also Related pictures in each step).
 # First step - project topic selection
 At first, I had to choose the topic of the project that I would work on during the year. I realized that choosing the topic is as critical as any other stage of the project, because at this stage I choose what I actually want to work on during the year and also the idea of the final result (How I want it to look like). If I don't choose a topic that interests me and that I connect with, it will be more difficult for me during the process of making and building the project due to a lack of interest and desire, and as a result, the level of the project in general will also be affected. In addition, choosing a basic level project will also have an impact on the final grade. Therefore, I made sure to choose an interesting topic and also at the best possible level.
 
@@ -15,6 +15,7 @@ I thought about creating a system that checks/ tracks the water level, alerts wh
 The new and current idea, like the initial previous topic, monitors the pets water level, alerts when it is low and automatically refills them. But differently, it does this for food as well. And beyond that, using additional technology, monitors and identifies their eating and drinking times, whether they are eating or drinking at a certain moment and if there are several animals then it also distinguishes who is eating or drinking at that moment (Basically identifies who is the pet, if he is eating or drinking and when). 
 That's how I chose a topic that interests me and that is of a very good level.
 
+# Second step - components selection
 
 
 
