@@ -16,6 +16,7 @@ The new and current idea, like the initial previous topic, monitors the pets wat
 That's how I chose a topic that interests me and that is of a very good level.
 
 # Second step - components selection
+After I chose the topic and it's abilities, I could begin to select the components that I would use to create the project.
 
 
 
